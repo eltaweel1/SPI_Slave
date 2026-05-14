@@ -1,54 +1,43 @@
-"# SPI_Slave" 
-# 📡 SPI Slave RTL Design
+# SPI Slave Interface & UVM Verification Environment
 
-An efficient, robust, and fully synthesizable **SPI (Serial Peripheral Interface) Slave** module implemented in Verilog/SystemVerilog. This design is optimized for FPGA/ASIC implementation, supporting high-speed synchronous data transfer between a microcontroller (Master) and peripheral logic.
-
----
-
-## 🚀 Features
-
-* **Full Duplex Communication:** Concurrent transmission and reception of serial data.
-* **Synchronous Design:** Clean clock-domain synchronization based on the SPI Serial Clock (`SS_n`, `SCLK`).
-* **Protocol Accuracy:** Accurate handling of standard SPI signals including active-low Slave Select.
-* **Synthesizable RTL:** Written with strict adherence to hardware synthesis guidelines, ready for Vivado, Quartus, or Design Compiler.
+An industrial-grade Universal Verification Methodology (UVM) environment and RTL design for a Synchronous Serial Peripheral Interface (SPI) Slave, integrated with a Single-Port RAM.
 
 ---
 
-## 🔌 Pin Description
-
-The module interfaces with the external SPI Master and the internal system logic using the following ports:
-
-### 🌐 SPI Interface (External)
-| Pin Name | Type | Width | Description |
-| :--- | :---: | :---: | :--- |
-| `MOSI` | Input | 1-bit | **Master Out Slave In:** Serial data input from the master. |
-| `SCLK` | Input | 1-bit | **Serial Clock:** Synchronizes the data movement. |
-| `SS_n` | Input | 1-bit | **Slave Select:** Active-low signal to enable the slave. |
-| `MISO` | Output | 1-bit | **Master In Slave Out:** Serial data output to the master. |
-
-### 🧠 System Interface (Internal)
-| Pin Name | Type | Width | Description |
-| :--- | :---: | :---: | :--- |
-| `clk` | Input | 1-bit | Main System Clock. |
-| `rst_n` | Input | 1-bit | Asynchronous Active-Low Reset. |
-| `tx_data` | Input | 8-bit | Parallel data to be transmitted over MISO. |
-| `tx_valid`| Input | 1-bit | Handshake signal indicating `tx_data` is ready. |
-| `rx_data` | Output | 8-bit | Received parallel data from MOSI. |
-| `rx_valid`| Output | 1-bit | Asserted high when a full byte is successfully received. |
+## 📌 Project Overview
+This project demonstrates a complete Digital Design and Advanced Functional Verification flow. It features a robust **SPI Slave Interface** designed in Verilog HDL, paired with a complete, scalable **UVM testbench** built from scratch in SystemVerilog to ensure 100% design correctness.
 
 ---
 
-## 📊 Block Diagram & Architecture
+## 🛠️ Key Features
 
-The design consists of an internal **Finite State Machine (FSM)** and **Shift Registers** that orchestrate the serialization and deserialization of data packets.
+### 1. RTL Design (SPI Slave)
+* **Synchronized Communication:** Full implementation of serial-to-parallel and parallel-to-serial data conversion.
+* **FSM-Driven Protocol:** A robust Finite State Machine (FSM) handles SPI protocol states securely (Address Setup, Write Cycles, Read Cycles).
+* **Memory Integration:** Connected seamlessly with an on-chip Single-Port RAM for data storage.
 
+### 2. Advanced Verification (UVM Environment)
+* **Standard Architecture:** Modular environment utilizing UVM Factory Overrides, Component Phasing, and TLM ports for maximum reusability.
+* **Full Component Suite:** Contains custom-built UVM components: `UVM Driver`, `UVM Monitor`, `UVM Agents`, and a self-checking `UVM Scoreboard`.
+* **Constrained-Random Testing:** Stimulus generation to stress-test the design against corner cases.
+* **100% Coverage Target:** Achieved **100% Functional and Code Coverage** through comprehensive coverage metrics.
+* **Dynamic Checking:** Integrated **SystemVerilog Assertions (SVA)** for real-time protocol violation checks during high-speed operations.
+
+### 3. FPGA & Tool Flow
+* Automated simulation and synthesis using custom **TCL scripts ("do files")**.
+* Tested and verified using **Siemens EDA's Questa Sim** and **Xilinx Vivado**.
+
+---
+
+## 🏗️ Verification Architecture
+
+The testbench structure follows the standard UVM hierarchy:
 ```text
-       +---------------------------------------------+
-       |                  SPI SLAVE                  |
-       |                                             |
-=====> | MOSI (Serial In)      (Parallel Out) rx_data| =====>
-=====> | SCLK                                        |
-=====> | SS_n                  (Parallel In)  tx_data| <=====
-<===== | MISO (Serial Out)                           |
-       |                                             |
-       +---------------------------------------------+
+uvm_test
+└── uvm_env
+    ├── spi_agent (Active)
+    │   ├── spi_sequencer
+    │   ├── spi_driver
+    │   └── spi_monitor
+    ├── spi_scoreboard (Self-Checking)
+    └── spi_coverage_collector
