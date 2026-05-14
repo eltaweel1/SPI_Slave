@@ -1,10 +1,6 @@
 "# SPI_Slave" 
 # 📡 SPI Slave RTL Design
 
-[![Verilog](https://img.shields.io/badge/Language-Verilog%20/%20SystemVerilog-blue.svg)](https://en.wikipedia.org/wiki/Verilog)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Contributions-Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg)](####)
-
 An efficient, robust, and fully synthesizable **SPI (Serial Peripheral Interface) Slave** module implemented in Verilog/SystemVerilog. This design is optimized for FPGA/ASIC implementation, supporting high-speed synchronous data transfer between a microcontroller (Master) and peripheral logic.
 
 ---
