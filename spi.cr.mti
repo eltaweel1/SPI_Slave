@@ -1,0 +1,169 @@
+D:/DIGITAL/Verification/project_spi_slave/top.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/top.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+** Note: (vlog-2286) D:/DIGITAL/Verification/project_spi_slave/top.sv(5): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling package top_sv_unit
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package SPI_slave_test_pkg
+-- Importing package SPI_slave_env_pkg
+-- Importing package SPI_slave_agent_pkg
+-- Importing package SPI_slave_driver_pkg
+-- Importing package SPI_slave_sequence_item_pkg
+-- Importing package shared_pkg
+-- Importing package SPI_slave_sequencer_pkg
+-- Importing package SPI_slave_monitor_pkg
+-- Importing package SPI_slave_config_pkg
+-- Importing package SPI_slave_scoreboard_pkg
+-- Importing package SPI_slave_coverage_pkg
+-- Importing package SPI_slave_main_sequence_pkg
+-- Importing package SPI_slave_reset_sequence_pkg
+-- Compiling module top
+
+Top level modules:
+	top
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_config.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_config.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package SPI_slave_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/DIGITAL/Verification/project_spi_slave/SPI_slave_config.sv(5): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_sequence_item.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_sequence_item.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package SPI_slave_sequence_item_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package shared_pkg
+** Note: (vlog-2286) D:/DIGITAL/Verification/project_spi_slave/SPI_slave_sequence_item.sv(9): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_test.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_test.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package SPI_slave_test_pkg
+-- Importing package SPI_slave_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package SPI_slave_agent_pkg
+-- Importing package SPI_slave_driver_pkg
+-- Importing package SPI_slave_sequence_item_pkg
+-- Importing package shared_pkg
+-- Importing package SPI_slave_sequencer_pkg
+-- Importing package SPI_slave_monitor_pkg
+-- Importing package SPI_slave_config_pkg
+-- Importing package SPI_slave_scoreboard_pkg
+-- Importing package SPI_slave_coverage_pkg
+-- Importing package SPI_slave_main_sequence_pkg
+-- Importing package SPI_slave_reset_sequence_pkg
+** Note: (vlog-2286) D:/DIGITAL/Verification/project_spi_slave/SPI_slave_test.sv(9): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/shared_pkg.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/shared_pkg.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package shared_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_reset_sequence.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_reset_sequence.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package SPI_slave_reset_sequence_pkg
+** Note: (vlog-2286) D:/DIGITAL/Verification/project_spi_slave/SPI_slave_reset_sequence.sv(5): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package shared_pkg
+-- Importing package SPI_slave_sequence_item_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_sequencer.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_sequencer.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package SPI_slave_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package SPI_slave_sequence_item_pkg
+-- Importing package shared_pkg
+** Note: (vlog-2286) D:/DIGITAL/Verification/project_spi_slave/SPI_slave_sequencer.sv(6): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_Golden.v {1 {vlog -work work -vopt -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_Golden.v
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module SPI_slave_Golden
+
+Top level modules:
+	SPI_slave_Golden
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/sva_slave.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/sva_slave.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module sva_slave
+
+Top level modules:
+	sva_slave
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_if.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_if.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface SPI_slave_if
+
+Top level modules:
+	--none--
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_agent.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_agent.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package SPI_slave_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/DIGITAL/Verification/project_spi_slave/SPI_slave_agent.sv(5): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package SPI_slave_driver_pkg
+-- Importing package SPI_slave_sequence_item_pkg
+-- Importing package shared_pkg
+-- Importing package SPI_slave_sequencer_pkg
+-- Importing package SPI_slave_monitor_pkg
+-- Importing package SPI_slave_config_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_monitor.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_monitor.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package SPI_slave_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) D:/DIGITAL/Verification/project_spi_slave/SPI_slave_monitor.sv(6): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package SPI_slave_sequence_item_pkg
+-- Importing package shared_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_env.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_env.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package SPI_slave_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package SPI_slave_agent_pkg
+-- Importing package SPI_slave_driver_pkg
+-- Importing package SPI_slave_sequence_item_pkg
+-- Importing package shared_pkg
+-- Importing package SPI_slave_sequencer_pkg
+-- Importing package SPI_slave_monitor_pkg
+-- Importing package SPI_slave_config_pkg
+-- Importing package SPI_slave_scoreboard_pkg
+-- Importing package SPI_slave_coverage_pkg
+** Note: (vlog-2286) D:/DIGITAL/Verification/project_spi_slave/SPI_slave_env.sv(8): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} D:/DIGITAL/Verification/project_spi_slave/SPI_slave_scoreboard.sv {1 {vlog -work work -vopt -sv -stats=none D:/DIGITAL/Verification/project_spi_slave/SPI_slave_scoreboard.sv
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package SPI_slave_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package SPI_slave_sequence_item_pkg
+-- Importing package shared_pkg
+** Note: (vlog-2286) D:/DIGITAL/Verification/project_spi_slave/SPI_slave_scoreboard.sv(8): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}}
